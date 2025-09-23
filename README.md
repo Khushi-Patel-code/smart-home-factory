@@ -11,7 +11,7 @@ A **test driver** (`Main.java`) iterates through all devices in the data file an
 - Abstract Factory patterns are used for creating brand-specific devices.  
 - Factory Method patterns are used to configure **power** and **battery** after device creation.  
 - Supports multiple brands: Brand A and Brand B.  
-- Reads and configures device infomration from `data.txt`.  
+- Reads and configures device information from `data.txt`.  
 - Demonstrates device creation using a **test driver**(`Main.java`)  
 - Includes UML diagram showing class hierarchy and relationships.
 
@@ -62,7 +62,7 @@ SmartDeviceFactory/
 ## Usage ▶️
 1. Clone the repository:
 ```bash
-git clone
+git clone https://github.com/Khushi-Patel-code/SmartDeviceFactory
 ```
 2. Open the project in **IntelliJ IDEA**. 
 3. Run **Main.java** from the `src` folder.
@@ -86,7 +86,7 @@ git clone
   Device: Smart Bulb
   Power: 10.0 watts
   ```
-## Test Driver Output
+## Test Driver Output 📊
   Screen dump of the output while testing the code by running `Main.java`. <br>
   <img src="Images/Output/TestDriverOutput1.png" alt="Test Driver Output 1" width="500"/>
   <img src="Images/Output/TestDriverOutput2.png" alt="Test Driver Output 2" width="500"/>
