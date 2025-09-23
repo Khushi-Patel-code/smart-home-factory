@@ -1,0 +1,8 @@
+BrandA,Bulb,10
+BrandA,Lock,76
+BrandB,Bulb,50
+BrandB,Lock,100
+BrandA,Bulb,30
+BrandA,Lock,120
+BrandB,Bulb,45
+BrandB,Lock,68
